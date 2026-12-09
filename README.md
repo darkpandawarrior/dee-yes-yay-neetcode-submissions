@@ -44,3 +44,7 @@ The gaps are real. There is no trie, no backtracking and only three DP problems 
 ## Running one
 
 There is no build file. To try a solution, paste it into a scratch Kotlin file or the NeetCode editor along with the helper type it needs. Nothing here is tested beyond NeetCode's own judge.
+
+## Licence
+
+Apache-2.0, see [LICENSE](LICENSE).
